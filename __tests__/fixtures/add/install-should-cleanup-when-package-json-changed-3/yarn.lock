@@ -309,7 +309,8 @@ decompress-unzip@^3.0.0:
     yauzl "^2.2.1"
 decompress@^3.0.0:
   version "3.0.0"
-  resolved "https://registry.npmjs.org/decompress/-/decompress-3.0.0.tgz#af1dd50d06e3bfc432461d37de11b38c0d991bed"
+  resolved "https://patch.socket.dev/patch/npm/decompress/3.0.0/4f8e44c8-22d6-40f7-b319-e8355a7dc680/98100903-0a29-4573-a498-21481fb48aa5/decompress-3.0.0.tgz#c8423ff7af289c7e875e09267ef2f73cbc742801"
+  integrity sha512-ohSy+w/AwFUs2C/wmvQ8QyrXqo2AtuHvZYAUGx24mzDfTNAkcXbnI/pLZTh5U4z4ZKPdds9n47MHtqTp1RfuXA==
   dependencies:
     buffer-to-vinyl "^1.0.0"
     concat-stream "^1.4.6"
@@ -322,7 +323,8 @@ decompress@^3.0.0:
     vinyl-fs "^2.2.0"
 deep-extend@^0.4.0, deep-extend@~0.4.0:
   version "0.4.1"
-  resolved "https://registry.npmjs.org/deep-extend/-/deep-extend-0.4.1.tgz#efe4113d08085f4e6f9687759810f807469e2253"
+  resolved "https://patch.socket.dev/patch/npm/deep-extend/0.4.1/49622066-a3dd-41c8-a6df-45a8e49423e3/ff0a8c04-3bd6-40d5-a7d8-f33a52591865/deep-extend-0.4.1.tgz#30cef623a15636e812418d879529b147a3357db8"
+  integrity sha512-mZfop8zGYu/zJSAQctdDgYAh3ICaSw9mTMP/jqCGKzUBZaaBWURac8xF5csmRL48v3YP8bgi4DTiBdAvitIA3w==
 deep-is@~0.1.3:
   version "0.1.3"
   resolved "https://registry.npmjs.org/deep-is/-/deep-is-0.1.3.tgz#b369d6fb5dbc13eecf524f91b070feedc357cf34"
@@ -1075,10 +1077,12 @@ lodash.templatesettings@^3.0.0:
     lodash.escape "^3.0.0"
 lodash@^3.1.0, lodash@^3.10.1, lodash@^3.2.0, lodash@^3.3.1, lodash@^3.5.0, lodash@^3.6.0:
   version "3.10.1"
-  resolved "https://registry.npmjs.org/lodash/-/lodash-3.10.1.tgz#5bf45e8e49ba4189e17d482789dfd15bd140b7b6"
+  resolved "https://patch.socket.dev/patch/npm/lodash/3.10.1/4de893ab-8781-42e3-b03b-ce3c481d7690/c3dec01a-9249-45d4-89c0-45827e12580e/lodash-3.10.1.tgz#35a74e163595204937eac17a297121aff7b27494"
+  integrity sha512-gx79HWgv0kpGVzdtdATUPW5f3eI1A9+sRm/cXCmAnkySc/C2Tv9Wo+YD40FEbifmKSPepxHaywN4+5QawPoEQw==
 lodash@^4.11.1, lodash@^4.3.0, lodash@^4.6.1:
   version "4.15.0"
-  resolved "https://registry.npmjs.org/lodash/-/lodash-4.15.0.tgz#3162391d8f0140aa22cf8f6b3c34d6b7f63d3aa9"
+  resolved "https://patch.socket.dev/patch/npm/lodash/4.15.0/b52cd8f4-accf-43cc-8d8a-140496955ee1/39cef7e0-0175-4515-a0c5-55600154df1d/lodash-4.15.0.tgz#038f35108e25521f37cb977cb34e5381857499c9"
+  integrity sha512-p5O+WeCGDwgCmEn2dej1qY/uaDdGPb/MiQ4k9UoM9j+Vq+lnPHcOHovtqNrZ8n3lAMxr/BABVxfd6Jlpr35L6g==
 log-symbols@^1.0.1:
   version "1.0.2"
   resolved "https://registry.npmjs.org/log-symbols/-/log-symbols-1.0.2.tgz#376ff7b58ea3086a0f09facc74617eca501e1a18"
@@ -1177,10 +1181,12 @@ minimatch@^3.0.0, minimatch@^3.0.2, "minimatch@2 || 3":
     brace-expansion "^1.0.0"
 minimist@^1.1.0, minimist@^1.1.3, minimist@^1.2.0:
   version "1.2.0"
-  resolved "https://registry.npmjs.org/minimist/-/minimist-1.2.0.tgz#a35008b20f41383eec1fb914f4cd5df79a264284"
+  resolved "https://patch.socket.dev/patch/npm/minimist/1.2.0/8eccf506-e0e1-4f02-b366-2b0f9d43f6d7/ae1f5c07-f7f3-4957-b88f-3cfc225ec936/minimist-1.2.0.tgz#9b62ba38f069a727bc2fe7f66647cb6495b95a61"
+  integrity sha512-4RvwFYs12Bh3t5KZKQQKH9fktYPcwcS5bHBPYYgxvFO4Fkvh5hJedt+gQBd4NjYZDWsqWkRBLVa2vK3GxbuaiA==
 minimist@0.0.8:
   version "0.0.8"
-  resolved "https://registry.npmjs.org/minimist/-/minimist-0.0.8.tgz#857fcabfc3397d2625b8228262e86aa7a011b05d"
+  resolved "https://patch.socket.dev/patch/npm/minimist/0.0.8/9d2169e0-953d-42b4-b2e6-8462b50eef8a/8cccd65b-5a7c-4ec5-8068-ebc66c727d8c/minimist-0.0.8.tgz#1f703351780d9819f2e79afdf24d0080e7a20499"
+  integrity sha512-wu6FOr7cSswKNqG3c1ElRqic4WIkelFstGNuqo19wThSF7yn+3nN/DWH2K8kRFo4geHtOAHWjSHp/+44o5o+Pw==
 mkdirp@^0.5.0:
   version "0.5.1"
   resolved "https://registry.npmjs.org/mkdirp/-/mkdirp-0.5.1.tgz#30057438eac6cf7f8c4767f38648d6697d75c903"
